@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `holdfast` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # holdfast
 
 **Tar archives extracted with the `data` filter — tar-slip path traversal proven blocked both ways in CI.**
